@@ -80,3 +80,7 @@ event_groups.c   事件组
 list.c           链表，FreeRTOS 内部大量使用
 stream_buffer.c  流缓冲区、消息缓冲区
 ```
+
+区分一下任务，节点，链表
+![[Pasted image 20260625173745.png]]
+![[Pasted image 20260625173907.png]]
